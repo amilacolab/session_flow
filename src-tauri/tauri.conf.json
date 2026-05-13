@@ -1,0 +1,70 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "task-flow",
+  "version": "1.0.0",
+  "identifier": "com.ddrexar.task-flow",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../build"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Focus Planner OS",
+        "width": 1200,
+        "height": 800,
+        "dragDropEnabled": false,
+        "decorations": false,
+        "maximized": true,
+        "transparent": true
+      },
+      {
+        "label": "widget",
+        "title": "Focus Widget",
+        "width": 320,
+        "height": 80,
+        "decorations": false,
+        "transparent": true,
+        "alwaysOnTop": true,
+        "visible": false,
+        "skipTaskbar": true,
+        "shadow": false,
+        "resizable": false,
+        "maximizable": false,
+        "dragDropEnabled": false,
+        "url": "/widget"
+      },
+      {
+        "label": "quick-add",
+        "title": "Quick Add",
+        "width": 650,
+        "height": 80,
+        "decorations": false,
+        "transparent": true,
+        "alwaysOnTop": true,
+        "visible": false,
+        "center": true,
+        "skipTaskbar": true,
+        "resizable": false,
+        "url": "/quick-add"
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ]
+  }
+}

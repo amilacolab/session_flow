@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="%sveltekit.assets%/favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script>
+      // Disable the default browser right-click menu globally
+      document.addEventListener('contextmenu', event => event.preventDefault());
+    </script>
+    <title>Tauri + SvelteKit App</title>
+    %sveltekit.head%
+  </head>
+  <body style="background-color: transparent !important; margin: 0; overflow: hidden;" data-sveltekit-preload-data="hover">
+    <div style="display: contents">%sveltekit.body%</div>
+  </body>
+</html>
